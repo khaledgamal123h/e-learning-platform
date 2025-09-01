@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    background: url(images/page1.jpg);
+    background-size: cover;
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-top: 80px;
+}
+
+form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 380px;
+    height: 480px;
+    background: rgba(120, 118, 118, 0.5);
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.input-group-login {
+
+    position: absolute;
+    top: 350px;
+
+    width: 350px;
+    height: 400px;
+    transition: .5s;
+
+}
+
+.input-group-register {
+
+    position: absolute;
+    top: 350px;
+
+    width: 330px;
+    transition: .5s;
+
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 0;
+    padding-left: 10px;
+    margin: 5px 0;
+    border-left: 0;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 1px solid #999;
+    background: transparent;
+} 
+::placeholder {
+    color: #fff;
+}
+
+input[value="login"] {
+    position: absolute;
+    top: 290px;
+    left: 110px;
+    width: 130px;
+    height: 35px;
+    background: #0077ff;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+input [value="login"]:hover {
+    background: #fff;
+    color: #0077ff;
+}
+
+input[value="Register"] {
+    position: absolute;
+    top: 415px;
+    left: 110px;
+    width: 130px;
+    height: 35px;
+    background: #0077ff;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+input [value="Register"]:hover {
+    background: #fff;
+    color: #0077ff;
+}
+
+
+p {
+    position: absolute;
+    top: 360px;
+    left: 50px;
+    color: #fff;
+    cursor: pointer;
+}  
+
+p:hover {
+    color: #72c9ff;
+}
+
+.check-box {
+    margin: 30px 10px 34px 0;
+}
+
+span {
+    color: whitesmoke;
+    font-size: 14px;
+    bottom: 80px;
+    position: absolute;
+
+}
+
+span:hover {
+    color: #72c9ff;
+}
+.centered {
+   
+    color: #0077ff;
+    text-align: center;
+  }
+  

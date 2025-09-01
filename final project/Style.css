@@ -1,0 +1,54 @@
+img{
+   width: 33%;
+   border:1px solid white ;
+   border-radius: 10px;
+}
+.box{
+width: 30%;
+display: inline-block;
+text-align: center;
+
+margin: 50px 10px 70px 10px;
+background-color: rgba(85, 87, 87, 0.639);
+padding: 80px 0 50px 0;
+border-radius: 10px;
+
+}
+.box:hover{
+   background-color: rgba(246, 246, 246, 0.452);
+   border-left: 3px dashed rgba(255, 44, 44, 0.72);
+}
+a{
+   color: white;
+   text-decoration: none;
+}
+.lol{
+   text-align: center;
+   background-color: rgba(26, 26, 87, 0.607);
+   padding:20px 0 ;
+}
+section{
+   text-align: center;
+}
+button{
+   background-color: rgba(65, 66, 63, 0);
+   display: inline-block;
+   padding: 15px;
+   margin-top: 30px;
+   border: 1px dashed white;
+   cursor: pointer; 
+  
+}
+ button:hover{
+
+   background-color: rgba(65, 66, 63, 0.7);
+   border: 2px dashed rgb(0, 0, 0);
+   padding: 20px;
+ }
+ h1{
+   color: white;
+ }
+ 
+ h1:hover{
+   color: rgb(0, 0, 0);
+ }

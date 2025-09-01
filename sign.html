@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title> sign up </title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="page1.css">
+
+
+</head>
+
+<body>
+
+
+
+
+  <form id="register" class="input-group-register">
+    <h2>Register</h2>
+    <input type="text" id="username" class="input-field" placeholder="User Name" required>
+    <input type="email" id="email" class="input-field" placeholder="Enter Email" required>
+    <input type="tel" id="phone" class="input-field" placeholder="Phone Number" required>
+    <input type="password" id="password" class="input-field" placeholder="Enter Password" required>
+    <input type="password" id="confirmPassword" class="input-field" placeholder="Confirm Password" required>
+    <input type="submit" value="Register">
+    <input type="checkbox" class="check-box" required><span>I hereby declare that the above information provided is true
+      and correct.</span>
+  </form>
+
+  <script>
+    document.getElementById("register").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const username = document.getElementById("username").value;
+      const email = document.getElementById("email").value;
+      const phone = document.getElementById("phone").value;
+      const password = document.getElementById("password").value;
+      const confirmPassword = document.getElementById("confirmPassword").value;
+
+      if (!username || !email || !phone || !password || !confirmPassword) {
+        alert("Please fill in all fields!");
+        return;
+      }
+
+      //  هنا بيفحص الاميل ويشوف الشروط 
+      const emailRegex = /\S+@\S+\.\S+/;
+      if (!emailRegex.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+      }
+
+      // هنا بيفحص كلمة المرور يعني
+
+      if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      alert("Registration successful!");
+      window.location.href = "login.html";
+    });
+  </script>
+
+
+  </form>
+
+</body>

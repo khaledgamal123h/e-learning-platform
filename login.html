@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title> home </title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="page1.css">
+
+</head>
+
+<body>
+    <form id='login' class='input-group-login'>
+        <h2> login </h2>
+        <div class="field email"> 
+        <input type="text" id="text" class='input-field' placeholder=" Email" required>
+    </div>
+        <div class="error error-txt"> Email can't be blank </div>
+        <div class="field password">
+        <input type="password" id="password" class='input-field' placeholder="Enter password " required>
+    </div>
+        <input type="button" value ="login"id ='btn'class= 'btn'>
+        <p> Don't have an account? <a href="sign.html"> Register </a></p>
+
+    </form>
+<script > 
+let email = document.getElementById('text');
+let pass =document.getElementById('password');
+let btn=document.getElementById('btn')
+btn.onclick = function() {
+    if(email.value == ''){
+        alert('Enter your email')
+     } else if(pass.value== ''){
+        alert('Enter your password')
+    } else if(email.value== '' && pass.value== '' ){
+        alert('Enter your email and password')
+    }else {
+        window.location.href ="index.html";
+    }
+}
+</script>
+</body>
+
+
+</form>
+
+
+</body>
